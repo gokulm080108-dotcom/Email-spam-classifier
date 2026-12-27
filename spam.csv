@@ -1,0 +1,11 @@
+label,message
+spam,"Congratulations! You won a free prize"
+spam,"Claim your free cash reward now"
+spam,"You have won a lottery"
+spam,"Click here to get a free gift"
+spam,"Win money instantly"
+ham,"Your college classes start tomorrow"
+ham,"Please attend the project meeting"
+ham,"Your examination timetable is available"
+ham,"The assignment submission date is Monday"
+ham,"Please check your college email"
